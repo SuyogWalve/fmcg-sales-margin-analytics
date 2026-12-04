@@ -20,3 +20,4 @@ PARTITION BY, fan-out handling with separate CTEs, NULLIF-safe percentages.
 
 ## Files
 - Project2_SQL.sql: all queries and views, with expected check values.
+- Power BI dashboard: coming soon
