@@ -305,8 +305,8 @@ GROUP BY D.FY
 ORDER BY D.FY;
 
 /* ---------------------------------------------------------------------
-   15. BONUS (not yet run): ROUTE GROWTH FY25-26 vs FY24-25 (LAG)
-   Expected: lowest R09 -6.89 | highest R03 21.58 (check after running)
+   15. BONUS (verified): ROUTE GROWTH FY25-26 vs FY24-25 (LAG)
+   Expected: lowest R09 -6.89 | highest R03 21.58 (verified)
    --------------------------------------------------------------------- */
 WITH RouteFY AS (
     SELECT S.RouteID, D.FY, SUM(S.NetSales) AS NetSales
